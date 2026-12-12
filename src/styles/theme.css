@@ -1,0 +1,280 @@
+@import 'tailwindcss';
+
+/*
+  Meridian tokens.
+
+  Raw values (--md-raw-*) are palette entries. Components never reference them.
+  Semantic values (--md-*) are the public contract, mapped into Tailwind via
+  @theme inline so utilities like bg-surface follow the active theme.
+
+  Text and fill pairs in both themes are held to WCAG AA (4.5:1) by
+  src/styles/theme.test.ts. Placeholders use ink-subtle and meet the same bar.
+*/
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-surface: var(--md-surface);
+  --color-surface-raised: var(--md-surface-raised);
+  --color-surface-sunken: var(--md-surface-sunken);
+  --color-ink: var(--md-ink);
+  --color-ink-muted: var(--md-ink-muted);
+  --color-ink-subtle: var(--md-ink-subtle);
+  --color-line: var(--md-line);
+  --color-line-strong: var(--md-line-strong);
+  --color-accent: var(--md-accent);
+  --color-accent-hover: var(--md-accent-hover);
+  --color-accent-ink: var(--md-accent-ink);
+  --color-accent-subtle: var(--md-accent-subtle);
+  --color-danger: var(--md-danger);
+  --color-danger-hover: var(--md-danger-hover);
+  --color-danger-ink: var(--md-danger-ink);
+  --color-danger-subtle: var(--md-danger-subtle);
+  --color-success: var(--md-success);
+  --color-success-subtle: var(--md-success-subtle);
+  --color-warning: var(--md-warning);
+  --color-warning-subtle: var(--md-warning-subtle);
+  --color-focus: var(--md-focus);
+  --color-overlay: var(--md-overlay);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.125rem;
+
+  --shadow-sm: var(--md-shadow-sm);
+  --shadow-md: var(--md-shadow-md);
+  --shadow-lg: var(--md-shadow-lg);
+
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* token-group:light */
+:root {
+  color-scheme: light;
+  --md-raw-paper: #f7f5f2;
+  --md-raw-paper-raised: #fffcf8;
+  --md-raw-paper-sunken: #efeae4;
+  --md-raw-stone-900: #1c1917;
+  --md-raw-stone-600: #5e564e;
+  --md-raw-stone-500: #6e6660;
+  --md-raw-sand-300: #e4ddd4;
+  --md-raw-sand-400: #cfc6bb;
+  --md-raw-teal-800: #0c5c59;
+  --md-raw-teal-700: #0f6e6b;
+  --md-raw-teal-50: #e5f4f3;
+  --md-raw-mist: #f4fffe;
+  --md-raw-red-800: #912018;
+  --md-raw-red-700: #b42318;
+  --md-raw-red-50: #fff7f6;
+  --md-raw-red-100: #fdeceb;
+  --md-raw-green-700: #067647;
+  --md-raw-green-50: #e6f4ee;
+  --md-raw-orange-700: #b54708;
+  --md-raw-orange-50: #fef4e6;
+
+  --md-surface: var(--md-raw-paper);
+  --md-surface-raised: var(--md-raw-paper-raised);
+  --md-surface-sunken: var(--md-raw-paper-sunken);
+  --md-ink: var(--md-raw-stone-900);
+  --md-ink-muted: var(--md-raw-stone-600);
+  --md-ink-subtle: var(--md-raw-stone-500);
+  --md-line: var(--md-raw-sand-300);
+  --md-line-strong: var(--md-raw-sand-400);
+  --md-accent: var(--md-raw-teal-700);
+  --md-accent-hover: var(--md-raw-teal-800);
+  --md-accent-ink: var(--md-raw-mist);
+  --md-accent-subtle: var(--md-raw-teal-50);
+  --md-danger: var(--md-raw-red-700);
+  --md-danger-hover: var(--md-raw-red-800);
+  --md-danger-ink: var(--md-raw-red-50);
+  --md-danger-subtle: var(--md-raw-red-100);
+  --md-success: var(--md-raw-green-700);
+  --md-success-subtle: var(--md-raw-green-50);
+  --md-warning: var(--md-raw-orange-700);
+  --md-warning-subtle: var(--md-raw-orange-50);
+  --md-focus: var(--md-raw-teal-700);
+  --md-overlay: rgb(28 25 23 / 0.48);
+  --md-shadow-sm: 0 1px 2px rgb(28 25 23 / 0.06);
+  --md-shadow-md: 0 12px 32px rgb(28 25 23 / 0.1);
+  --md-shadow-lg: 0 24px 64px rgb(28 25 23 / 0.18);
+}
+
+/* token-group:light-explicit */
+[data-theme='light'] {
+  color-scheme: light;
+  --md-raw-paper: #f7f5f2;
+  --md-raw-paper-raised: #fffcf8;
+  --md-raw-paper-sunken: #efeae4;
+  --md-raw-stone-900: #1c1917;
+  --md-raw-stone-600: #5e564e;
+  --md-raw-stone-500: #6e6660;
+  --md-raw-sand-300: #e4ddd4;
+  --md-raw-sand-400: #cfc6bb;
+  --md-raw-teal-800: #0c5c59;
+  --md-raw-teal-700: #0f6e6b;
+  --md-raw-teal-50: #e5f4f3;
+  --md-raw-mist: #f4fffe;
+  --md-raw-red-800: #912018;
+  --md-raw-red-700: #b42318;
+  --md-raw-red-50: #fff7f6;
+  --md-raw-red-100: #fdeceb;
+  --md-raw-green-700: #067647;
+  --md-raw-green-50: #e6f4ee;
+  --md-raw-orange-700: #b54708;
+  --md-raw-orange-50: #fef4e6;
+
+  --md-surface: var(--md-raw-paper);
+  --md-surface-raised: var(--md-raw-paper-raised);
+  --md-surface-sunken: var(--md-raw-paper-sunken);
+  --md-ink: var(--md-raw-stone-900);
+  --md-ink-muted: var(--md-raw-stone-600);
+  --md-ink-subtle: var(--md-raw-stone-500);
+  --md-line: var(--md-raw-sand-300);
+  --md-line-strong: var(--md-raw-sand-400);
+  --md-accent: var(--md-raw-teal-700);
+  --md-accent-hover: var(--md-raw-teal-800);
+  --md-accent-ink: var(--md-raw-mist);
+  --md-accent-subtle: var(--md-raw-teal-50);
+  --md-danger: var(--md-raw-red-700);
+  --md-danger-hover: var(--md-raw-red-800);
+  --md-danger-ink: var(--md-raw-red-50);
+  --md-danger-subtle: var(--md-raw-red-100);
+  --md-success: var(--md-raw-green-700);
+  --md-success-subtle: var(--md-raw-green-50);
+  --md-warning: var(--md-raw-orange-700);
+  --md-warning-subtle: var(--md-raw-orange-50);
+  --md-focus: var(--md-raw-teal-700);
+  --md-overlay: rgb(28 25 23 / 0.48);
+  --md-shadow-sm: 0 1px 2px rgb(28 25 23 / 0.06);
+  --md-shadow-md: 0 12px 32px rgb(28 25 23 / 0.1);
+  --md-shadow-lg: 0 24px 64px rgb(28 25 23 / 0.18);
+}
+
+/* token-group:dark */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --md-raw-ink-950: #0e0c0b;
+  --md-raw-ink-900: #141210;
+  --md-raw-ink-800: #1e1b18;
+  --md-raw-paper: #f6f3ee;
+  --md-raw-stone-300: #b7aea4;
+  --md-raw-stone-400: #8d847b;
+  --md-raw-line: #322e2a;
+  --md-raw-line-strong: #4a433c;
+  --md-raw-teal-200: #5fd0c8;
+  --md-raw-teal-300: #3dbeb6;
+  --md-raw-teal-900: #163330;
+  --md-raw-teal-950: #062726;
+  --md-raw-red-200: #ffb4ae;
+  --md-raw-red-300: #ff8a80;
+  --md-raw-red-900: #3a1816;
+  --md-raw-red-950: #3b0704;
+  --md-raw-green-300: #6ee7b3;
+  --md-raw-green-950: #123126;
+  --md-raw-orange-300: #fdb86a;
+  --md-raw-orange-950: #3a2712;
+
+  --md-surface: var(--md-raw-ink-900);
+  --md-surface-raised: var(--md-raw-ink-800);
+  --md-surface-sunken: var(--md-raw-ink-950);
+  --md-ink: var(--md-raw-paper);
+  --md-ink-muted: var(--md-raw-stone-300);
+  --md-ink-subtle: var(--md-raw-stone-400);
+  --md-line: var(--md-raw-line);
+  --md-line-strong: var(--md-raw-line-strong);
+  --md-accent: var(--md-raw-teal-300);
+  --md-accent-hover: var(--md-raw-teal-200);
+  --md-accent-ink: var(--md-raw-teal-950);
+  --md-accent-subtle: var(--md-raw-teal-900);
+  --md-danger: var(--md-raw-red-300);
+  --md-danger-hover: var(--md-raw-red-200);
+  --md-danger-ink: var(--md-raw-red-950);
+  --md-danger-subtle: var(--md-raw-red-900);
+  --md-success: var(--md-raw-green-300);
+  --md-success-subtle: var(--md-raw-green-950);
+  --md-warning: var(--md-raw-orange-300);
+  --md-warning-subtle: var(--md-raw-orange-950);
+  --md-focus: var(--md-raw-teal-300);
+  --md-overlay: rgb(0 0 0 / 0.64);
+  --md-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --md-shadow-md: 0 12px 32px rgb(0 0 0 / 0.45);
+  --md-shadow-lg: 0 24px 64px rgb(0 0 0 / 0.55);
+}
+
+/* token-group:dark-system */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --md-raw-ink-950: #0e0c0b;
+    --md-raw-ink-900: #141210;
+    --md-raw-ink-800: #1e1b18;
+    --md-raw-paper: #f6f3ee;
+    --md-raw-stone-300: #b7aea4;
+    --md-raw-stone-400: #8d847b;
+    --md-raw-line: #322e2a;
+    --md-raw-line-strong: #4a433c;
+    --md-raw-teal-200: #5fd0c8;
+    --md-raw-teal-300: #3dbeb6;
+    --md-raw-teal-900: #163330;
+    --md-raw-teal-950: #062726;
+    --md-raw-red-200: #ffb4ae;
+    --md-raw-red-300: #ff8a80;
+    --md-raw-red-900: #3a1816;
+    --md-raw-red-950: #3b0704;
+    --md-raw-green-300: #6ee7b3;
+    --md-raw-green-950: #123126;
+    --md-raw-orange-300: #fdb86a;
+    --md-raw-orange-950: #3a2712;
+
+    --md-surface: var(--md-raw-ink-900);
+    --md-surface-raised: var(--md-raw-ink-800);
+    --md-surface-sunken: var(--md-raw-ink-950);
+    --md-ink: var(--md-raw-paper);
+    --md-ink-muted: var(--md-raw-stone-300);
+    --md-ink-subtle: var(--md-raw-stone-400);
+    --md-line: var(--md-raw-line);
+    --md-line-strong: var(--md-raw-line-strong);
+    --md-accent: var(--md-raw-teal-300);
+    --md-accent-hover: var(--md-raw-teal-200);
+    --md-accent-ink: var(--md-raw-teal-950);
+    --md-accent-subtle: var(--md-raw-teal-900);
+    --md-danger: var(--md-raw-red-300);
+    --md-danger-hover: var(--md-raw-red-200);
+    --md-danger-ink: var(--md-raw-red-950);
+    --md-danger-subtle: var(--md-raw-red-900);
+    --md-success: var(--md-raw-green-300);
+    --md-success-subtle: var(--md-raw-green-950);
+    --md-warning: var(--md-raw-orange-300);
+    --md-warning-subtle: var(--md-raw-orange-950);
+    --md-focus: var(--md-raw-teal-300);
+    --md-overlay: rgb(0 0 0 / 0.64);
+    --md-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+    --md-shadow-md: 0 12px 32px rgb(0 0 0 / 0.45);
+    --md-shadow-lg: 0 24px 64px rgb(0 0 0 / 0.55);
+  }
+}
+
+@keyframes meridian-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.meridian-enter {
+  animation: meridian-enter 180ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meridian-enter {
+    animation: none;
+  }
+}

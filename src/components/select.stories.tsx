@@ -34,8 +34,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'A listbox opened from a button, not a fake text input. Arrow keys move, Enter commits, Escape restores focus to the trigger, and disabled options are skipped. Options are data because a listbox has no layout of its own.',
+        component: [
+          '**Usage.** Options are data, because a listbox has no layout of its own. This is a choice from a list, not a text field the person types into.',
+          '',
+          '**Accessibility.** Arrow keys move. Enter commits the option. Escape restores focus to the trigger. Disabled options are skipped. Pair it with Field so the label and description are wired up.',
+        ].join('\n'),
       },
     },
   },

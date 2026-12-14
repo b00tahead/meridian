@@ -8,8 +8,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Menu button pattern. Items are actions, so they are children rather than data. Arrows, Home, End, and typeahead move focus. Enter activates. Escape and Tab close the menu. A menu inside a dialog closes first.',
+        component: [
+          '**Usage.** A menu is a short list of commands. Items are actions, so they are children rather than data. Do not use a menu for navigation or for choosing a form value.',
+          '',
+          '**Accessibility.** Arrows, Home, End, and typeahead move focus. Enter activates the item. Escape and Tab close the menu and return focus. A menu inside a dialog closes first.',
+        ].join('\n'),
       },
     },
   },

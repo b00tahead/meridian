@@ -14,8 +14,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'The one action primitive. Primary is the next step, secondary is an alternative, ghost is for toolbars, and danger is destructive. Loading disables the control and sets aria-busy. The native type is left alone, so a button inside a form still submits unless you pass type="button".',
+        component: [
+          '**Usage.** Primary is the next step, secondary is an alternative, ghost is for toolbars, and danger is destructive. The native type is left alone, so a button inside a form still submits unless you pass type="button".',
+          '',
+          '**Accessibility.** Loading disables the control and sets aria-busy. IconButton requires a label, and that label is the accessible name. Focus uses the shared focus ring.',
+        ].join('\n'),
       },
     },
   },

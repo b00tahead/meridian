@@ -88,8 +88,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'A product screen built only from Meridian. Tabs, fields, a switch, an alert, and a confirm dialog. This file is an example. It is not part of the package export.',
+        component: [
+          '**Usage.** A product screen built only from Meridian: tabs, fields, a switch, an alert, and a confirm dialog. This file is an example and is not part of the package export.',
+          '',
+          '**Accessibility.** Tabs use arrow keys. The dialog takes focus and returns it on close. The alert uses role="status" unless its variant is danger.',
+        ].join('\n'),
       },
     },
   },

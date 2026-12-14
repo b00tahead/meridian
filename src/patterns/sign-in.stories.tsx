@@ -55,8 +55,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Submit with empty fields to see the error wiring. The button stays a submit button. Loading is a stand-in for the request.',
+        component: [
+          '**Usage.** Submit with empty fields to see the error wiring. Loading is a stand-in for the request. This pattern is an example and is not exported.',
+          '',
+          '**Accessibility.** The button stays a submit button. Each field connects its label and error with aria-describedby and aria-invalid.',
+        ].join('\n'),
       },
     },
   },

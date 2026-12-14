@@ -9,8 +9,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Choice controls stay on native inputs. Radios share a name and a fieldset, so arrow keys come from the browser. Switch is a checkbox with role="switch".',
+        component: [
+          '**Usage.** Checkbox and switch are for one option. RadioGroup is for one choice among several. Group the radios in RadioGroup so they share a name.',
+          '',
+          '**Accessibility.** These stay native inputs. Radios use a fieldset and legend, so arrow keys come from the browser. Switch is a checkbox with role="switch".',
+        ].join('\n'),
       },
     },
   },

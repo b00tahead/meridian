@@ -7,8 +7,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Automatic activation, matching the tabs pattern: arrows move and select, Home and End jump, and only the selected panel is shown. Vertical tabs use Up and Down.',
+        component: [
+          '**Usage.** Use tabs when several panels share one region and only one is visible. Activation is automatic: moving to a tab selects it.',
+          '',
+          '**Accessibility.** Arrow keys move and select. Home and End jump to the ends. Only the selected panel is shown. Vertical tabs use Up and Down.',
+        ].join('\n'),
       },
     },
   },

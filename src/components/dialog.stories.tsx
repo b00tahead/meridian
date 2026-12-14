@@ -8,8 +8,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Modal dialog. Focus moves to the dialog, Tab cycles inside it, Escape or the backdrop closes it, and focus returns to the trigger. The rest of the page is marked aria-hidden while it is open.',
+        component: [
+          '**Usage.** Use a dialog to confirm a destructive step, or for a short task that must finish before the rest of the page continues.',
+          '',
+          '**Accessibility.** Focus moves into the dialog. Tab cycles inside it. Escape or the backdrop closes it, and focus returns to the trigger. The rest of the page is aria-hidden while the dialog is open.',
+        ].join('\n'),
       },
     },
   },

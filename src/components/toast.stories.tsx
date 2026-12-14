@@ -32,8 +32,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Toasts render in a corner from ToastProvider. Success uses role="status". Errors use role="alert". The timer pauses while the pointer or focus is on the toast. The provider keeps at most four.',
+        component: [
+          '**Usage.** Call useToast from inside ToastProvider. Toasts render in a corner. The provider keeps at most four.',
+          '',
+          '**Accessibility.** Success uses role="status". Errors use role="alert". The timer pauses while the pointer or focus is on the toast.',
+        ].join('\n'),
       },
     },
   },

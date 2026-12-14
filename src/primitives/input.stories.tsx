@@ -10,8 +10,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Inputs and textareas pick up id, aria-invalid, aria-required, and aria-describedby from a parent Field. Outside a field they are ordinary labeled controls.',
+        component: [
+          '**Usage.** Wrap Input and Textarea in Field so the label, description, and error stay together. Outside a field they are ordinary controls and need their own label.',
+          '',
+          '**Accessibility.** Inside Field they receive id, aria-invalid, aria-required, and aria-describedby. The error text is in the accessible description.',
+        ].join('\n'),
       },
     },
   },

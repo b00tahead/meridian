@@ -13,8 +13,11 @@ const meta = {
   parameters: {
     docs: {
       description: {
-        component:
-          'Inline feedback. Danger uses role="alert" so it interrupts. Info, success, and warning use role="status" so they do not.',
+        component: [
+          '**Usage.** Inline feedback that stays in the page, next to the content it describes. Put the title in the title prop and the detail as children.',
+          '',
+          '**Accessibility.** Danger uses role="alert" so it interrupts. Info, success, and warning use role="status" so they do not.',
+        ].join('\n'),
       },
     },
   },

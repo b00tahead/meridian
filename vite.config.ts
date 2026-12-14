@@ -14,6 +14,7 @@ export default defineConfig({
           formats: ['es'],
           fileName: 'index',
         },
+        emptyOutDir: false,
         cssCodeSplit: false,
         rollupOptions: {
           external: ['react', 'react-dom', 'react/jsx-runtime'],

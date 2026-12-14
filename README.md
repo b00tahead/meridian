@@ -150,7 +150,7 @@ axe in jsdom does not prove contrast. The contrast contract is the CSS test, plu
 
 ## Published docs
 
-`.github/workflows/docs.yml` builds Storybook and deploys it to GitHub Pages with relative asset paths, so the site works under any project path. Pages uses the GitHub Actions source. Pushes to `main` publish the docs. CI typechecks, tests, builds the library, and builds Storybook. `.github/workflows/publish.yml` publishes `@b00tahead/meridian` to GitHub Packages when a release is published.
+`.github/workflows/docs.yml` builds Storybook and deploys it to GitHub Pages with relative asset paths, so the site works under any project path. The live docs are at https://b00tahead.github.io/meridian/. Pages uses the GitHub Actions source. Pushes to `main` publish the docs. CI typechecks, tests, builds the library, and builds Storybook. `.github/workflows/publish.yml` publishes `@b00tahead/meridian` to GitHub Packages when a release is published.
 
 ## Stack
 
